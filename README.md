@@ -76,7 +76,7 @@ Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-
 | [@joshrotenberg](https://github.com/joshrotenberg) | 53 |
 | [@steveklabnik](https://github.com/steveklabnik) | 50 |
 | [@renovate[bot]](https://github.com/apps/renovate) | 37 |
-| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 34 |
+| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 35 |
 | [@szabgab](https://github.com/szabgab) | 27 |
 | [@notriddle](https://github.com/notriddle) | 22 |
 | [@carols10cents](https://github.com/carols10cents) | 22 |
@@ -113,7 +113,7 @@ _No additional resource files found._
 ## Accessibility
 
 <!-- AI:start:accessibility -->
-No  was found when this README was generated. Check the
+No `accessibility-report.json` was found when this README was generated. Check the
 [Actions tab](https://github.com/Interested-Deving-1896/mdBook/actions) for repository-specific checks, and document an
 accessibility status only when a report or workflow provides evidence for it.
 
